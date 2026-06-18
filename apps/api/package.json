@@ -1,0 +1,31 @@
+{
+  "name": "@platform/api",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Fastify API gateway — tRPC + REST webhooks",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "type-check": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@fastify/cors": "^9.0.1",
+    "@fastify/helmet": "^11.1.1",
+    "@fastify/rate-limit": "^9.1.0",
+    "@platform/auth": "workspace:^",
+    "@platform/billing": "workspace:^",
+    "@platform/db": "workspace:^",
+    "@platform/tenant": "workspace:^",
+    "@trpc/server": "^11.0.0",
+    "fastify": "^4.27.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@platform/config": "workspace:*",
+    "tsx": "^4.10.0",
+    "typescript": "^5.4.0"
+  }
+}

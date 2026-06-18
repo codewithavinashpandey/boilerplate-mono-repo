@@ -1,0 +1,27 @@
+{
+  "name": "@platform/tenant",
+  "version": "0.1.0",
+  "description": "Tenant resolution middleware and context utilities",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "type-check": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@platform/auth": "workspace:^",
+    "@platform/db": "workspace:^"
+  },
+  "devDependencies": {
+    "@platform/config": "workspace:*",
+    "typescript": "^5.4.0"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "@platform/admin",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Platform admin dashboard — manage tenants, billing, support",
+  "scripts": {
+    "dev": "next dev -p 3002",
+    "build": "next build",
+    "start": "next start",
+    "type-check": "tsc --noEmit",
+    "clean": "rm -rf .next"
+  },
+  "dependencies": {
+    "@platform/auth": "workspace:^",
+    "@platform/billing": "workspace:^",
+    "@platform/db": "workspace:^",
+    "@platform/tenant": "workspace:^",
+    "@platform/ui": "workspace:^",
+    "next": "^14.2.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0"
+  },
+  "devDependencies": {
+    "@platform/config": "workspace:*",
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.4.0"
+  }
+}
